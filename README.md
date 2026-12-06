@@ -3,7 +3,7 @@
 </div>
 
 
-# Vishwajit Avarsekar
+# Vishwajit Avarsekar. 
 
 **Production back end engineer who builds AI systems on real foundations.**
 Based in Bangalore · Currently building a healthcare Chart-QA agent
